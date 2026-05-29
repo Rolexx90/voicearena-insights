@@ -1,0 +1,6 @@
+{
+  "name": "TTS Error Benchmark",
+  "description": "An academic-grade benchmark research article on how TTS defects predict human preference in head-to-head battles on VoiceArena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
